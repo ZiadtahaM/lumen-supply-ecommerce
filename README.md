@@ -1,18 +1,11 @@
-# 🛍️ Lumen Supply — Hardware & Everyday Rituals E-Commerce
+# لومِن سبلاي — نموذج متجر أجهزة وإضاءة للمكتب
 
+Static site, no build step. Open `index.html`.
 
-## Visual Preview
+- Arabic-first, RTL, SAR prices in Arabic-Indic numerals inside `<bdi dir="ltr">`.
+- Six products, each order button opens WhatsApp prefilled with name and price (`data-name` / `data-price` in `script.js`).
+- Warranty, returns, trial and out-of-warranty service section; store hours and maps link.
+- Replace before real use: WhatsApp number (`STORE` in `script.js`), phone, email, address, all prices.
+- Photos: StockSnap.io (CC0) via Openverse; see `credits.html`.
 
-<div align="center">
-  <img src="docs/images/preview.png" alt="Lumen Supply Modern Storefront Interface Preview" width="100%" style="border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);" />
-</div>
-
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-lumen--supply--ecommerce.pages.dev-0f172a?style=for-the-badge&logo=cloudflare)](https://lumen-tech-supply.pages.dev)
-
-> Clean, conversion-focused e-commerce storefront for minimalist home and workspace hardware.
-
----
-
-## 🚀 Live URL: [https://lumen-tech-supply.pages.dev](https://lumen-tech-supply.pages.dev)
-Local Port: `http://127.0.0.1:5034`
+Demo disclaimer in the footer of every page; credit line links to Ziad Taha's portfolio.
